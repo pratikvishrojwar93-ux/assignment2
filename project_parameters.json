@@ -1,0 +1,11 @@
+{
+  "catalog_name": "main",
+  "schema_name": "ecommerce",
+  "volume_name": "lakehouse_vol",
+  "source_folder": "Raw_DS",
+  "load_mode": "FULL",
+  "run_validation": "true",
+  "min_fact_rows": "1",
+  "notebook_root": "/Shared/ecommerce_assignment_02/notebooks",
+  "timeout_seconds": "3600"
+}
